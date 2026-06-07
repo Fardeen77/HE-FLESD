@@ -1,0 +1,5 @@
+torch
+torchvision
+torchaudio
+tqdm
+tenseal==0.3.16

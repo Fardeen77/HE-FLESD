@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+logs/
+runs/
+data/
+ckpt_latest.pth
+ckpt_round_*.pth
+flesd_final.pth
