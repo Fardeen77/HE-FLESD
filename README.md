@@ -19,3 +19,4 @@ HE-FLESD combines:
 ```bash
 python he_flesd.py
 ```
+Current configuration is set for research experimentation and may require substantial GPU resources (H100/H200/A100/L40S).
